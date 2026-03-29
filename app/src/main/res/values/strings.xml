@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">米游社 출석체크</string>
+    <string name="login_title">米游社 로그인</string>
+    <string name="login_subtitle">米游社에 로그인하면 쿠키가 자동으로 캡처됩니다</string>
+    <string name="btn_checkin_now">🎮 지금 출석하기</string>
+    <string name="btn_login">🔑 로그인</string>
+    <string name="btn_logout">로그아웃</string>
+    <string name="btn_settings">설정</string>
+    <string name="btn_logs">로그</string>
+    <string name="title_settings">설정</string>
+    <string name="title_logs">출석 기록</string>
+    <string name="label_auto_checkin">자동 출석체크</string>
+    <string name="label_checkin_time">출석 시간</string>
+    <string name="label_user_id">사용자 ID</string>
+    <string name="label_not_logged_in">로그인되지 않음</string>
+    <string name="label_logged_in">로그인됨</string>
+    <string name="label_no_logs">아직 출석 기록이 없습니다</string>
+    <string name="label_clear_logs">로그 삭제</string>
+    <string name="status_success">출석 성공!</string>
+    <string name="status_already">이미 출석 완료</string>
+    <string name="status_no_role">캐릭터 없음</string>
+    <string name="status_captcha">캡차 감지</string>
+    <string name="status_maintenance">서버 점검 중</string>
+    <string name="status_expired">쿠키 만료</string>
+    <string name="status_failed">실패</string>
+    <string name="msg_checkin_running">출석체크 중...</string>
+    <string name="msg_checkin_done">출석체크 완료!</string>
+    <string name="msg_no_cookie">먼저 로그인해주세요!</string>
+    <string name="msg_cookie_saved">쿠키가 저장되었습니다!</string>
+    <string name="msg_auto_on">자동 출석 활성화 (%s)</string>
+    <string name="msg_auto_off">자동 출석 비활성화</string>
+    <string name="miyoushe_url">https://www.miyoushe.com/ys</string>
+
+    <!-- Multi-Account -->
+    <string name="label_add_account">계정 추가</string>
+    <string name="label_manage_accounts">계정 관리</string>
+    <string name="label_account_count">%d개 계정</string>
+    <string name="msg_max_accounts">최대 %d개의 계정까지 추가할 수 있습니다</string>
+    <string name="msg_account_deleted">계정이 삭제되었습니다</string>
+    <string name="label_pc_mode">PC 버전</string>
+    <string name="label_mobile_mode">모바일</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors (dark theme based) -->
+    <color name="colorPrimary">#FF6C63FF</color>
+    <color name="colorPrimaryDark">#FF3D37A0</color>
+    <color name="colorPrimaryVariant">#FF9B93FF</color>
+    <color name="colorOnPrimary">#FFFFFFFF</color>
+    <color name="colorSecondary">#FF00D2FF</color>
+    <color name="colorSecondaryVariant">#FF0097B2</color>
+    <color name="colorOnSecondary">#FF000000</color>
+
+    <!-- Background -->
+    <color name="colorBackground">#FF0D1117</color>
+    <color name="colorSurface">#FF161B22</color>
+    <color name="colorSurfaceCard">#FF1C2333</color>
+    <color name="colorOnBackground">#FFE6EDF3</color>
+    <color name="colorOnSurface">#FFE6EDF3</color>
+
+    <!-- Status colors -->
+    <color name="colorSuccess">#FF4CAF50</color>
+    <color name="colorWarning">#FFFFAB40</color>
+    <color name="colorError">#FFEF5350</color>
+    <color name="colorInfo">#FF42A5F5</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#FFE6EDF3</color>
+    <color name="textSecondary">#FF8B949E</color>
+    <color name="textMuted">#FF484F58</color>
+
+    <!-- Game gradient colors -->
+    <color name="game_starrail_start">#FF4B6CB7</color>
+    <color name="game_starrail_end">#FF182848</color>
+    <color name="game_genshin_start">#FFFFB347</color>
+    <color name="game_genshin_end">#FFFF6B35</color>
+    <color name="game_zzz_start">#FF00D2FF</color>
+    <color name="game_zzz_end">#FF3A7BD5</color>
+    <color name="game_honkai3_start">#FFE040FB</color>
+    <color name="game_honkai3_end">#FF7C4DFF</color>
+    <color name="game_gakuen2_start">#FFFF5252</color>
+    <color name="game_gakuen2_end">#FFFF1744</color>
+    <color name="game_themis_start">#FF69F0AE</color>
+    <color name="game_themis_end">#FF00E676</color>
+
+    <!-- Misc -->
+    <color name="divider">#FF21262D</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="shimmer">#FF2D333B</color>
+</resources>
